@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf5Ij7lIPDMwDx2IcVTvSYogX3Ck4SjJKnxA&s height=100 alt=logo></center>
+    <center><h2>Karachi University Admission Form </h2></center>
+    <br><hr width="900"><br>
+    <form action=/action.php>
+      <center><table cellpadding="10">
+        <tr>
+          <td><b><Label>Name :</Label></b><br><input type="text" placeholder="Enter your Name" size="25"></td> 
+          <td><b><label>Father Name :</label></b><br><input type="text" placeholder="Enter your Father Name" size="25"></td>
+        </tr>
+        <tr>
+          <td><b><label>CNIC no.</label></b><br><input type="number" placeholder="Enter your CNIC no." style="width:205px;"></td>
+          <td><b><label>Birth date</label></b><br><input type="date" placeholder="Enter your Birth Date" style="width:205px;"></td>
+        </tr>
+        <tr>
+          <td><b><label>Phone no.</label></b><br><input type="number" placeholder="Enter your Phone no." style="width:205px;"></td>
+          <td><b><label>Father Phone No.</label></b><br><input type="number" placeholder="Enter your Father Phone No." style="width:205px;"></td>
+        </tr>
+      </table></center>
+      <center><h4>Pervious Result </h4></center>
+      <label for=xi>
+       <center><input type="radio" value="Class XI"name=class id="xi">Class XI</center>
+      </label>
+      <label for=xii>
+        <center><input type="radio" value="Class XII"name=class id="xii">Class XII</center>
+      </label>
+      <br>
+        <center><table cellpadding="10">
+          <td><b><label>Obtained Marks</label></b><br><input type="number" placeholder="Enter your Marks" style="width:205px;"></td>
+          <td><b><label>Percentage</label></b><br><input type="number" placeholder="Enter your Percentage" style="width:205px;"></td>
+        </table></center>
+       <center><h4>Field</h4></center>
+       <center><select name="field" id="field">
+        <option value="Select">Select</option>
+        <option value="Medical">Medical</option>
+        <option value="Engineering">Engineering</option>
+        <option value="Commerce">Commerce</option>
+      </select></center>
+      <center><h4>Gender </h4></center>
+      <label for=male>
+      <center><input type="radio" value="Male"name=gender id="male">Male</center>
+      </label>
+      <label for=female>
+      <center><input type="radio" value="Female"name=gender id="female">Female</center>
+      </label>
+      <center><h4>Martial Status</h4></center>
+      <label for=married>
+      <center><input type="radio" value="Married"name=status id="married">Married</center>
+      </label>
+      <label for=unmarried>
+      <center><input type="radio" value="Unmarried"name=status id="unmarried">Unmarried</center>
+      </label>
+      <center><table>
+        <tr>
+          <td><b><label>Complete Permanent Address</label></b><br><textarea name="Address" cols="30" rows="8"placeholder="Enter your address"></textarea></td>
+        </tr>
+        <tr>
+          <td><b><label>Postal Code</label></b><br><input type="number" placeholder="Enter Postal Code" style="width:232px;"></td>
+        </tr>
+      </table></center>
+      <br>
+      <center><input type="button" value="Submit"></center>
+    </form>
+</body>
+</html>
